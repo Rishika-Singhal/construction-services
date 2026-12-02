@@ -1,0 +1,116 @@
+.main-container {
+	padding: 0px;
+	min-height: 100vh;
+	text-align: center;
+}
+
+.light {
+	background-color: lightcyan;
+	color: darkblue;
+}
+
+.dark {
+	background-color: blue;
+	color: white;
+}
+
+header, footer {
+	background-color: deepskyblue;
+	color: white;
+	padding: 15px;
+	width: 100%;
+	margin: 0;
+}
+
+a {
+	text-decoration: none;
+}
+
+img {
+	width: 300px;
+	height: 200px;
+	border: 2px dashed blue;
+	border-radius: 5px;
+}
+
+.info-service-box {
+	width: 250px;
+	margin: 10px;
+	padding: 15px;
+	border: 2px solid darkblue;
+	background-color: lightblue;
+	border-radius: 10px;
+	text-align: justify;
+}
+
+.dark .info-service-box {
+	background-color: deepskyblue;
+	color: darkblue;
+}
+
+.dark .info-box {
+	background-color: blue;
+	color: white;
+	border-color: #81d4fa;
+}
+
+.services-container {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.service-box {
+	width: 320px;
+	height: 470px;
+	margin: 10px;
+	padding: 15px;
+	border: 2px solid darkblue;
+	background-color: lightskyblue;
+	text-align: justify;
+	border-radius: 10px;
+}
+
+.dark .service-box {
+	background-color: darkcyan;
+}
+
+.form-box {
+	width: 60%;
+	margin: 30px auto;
+	padding: 20px;
+	background-color: lightskyblue;
+	border: 2px solid darkblue;
+	border-radius: 10px;
+	text-align: center;
+}
+
+.dark .form-box {
+	background-color: darkcyan;
+	color: white;
+	border-color: darkblue;
+}
+
+input, select, textarea, button {
+	padding: 8px;
+	margin: 5px;
+	border-radius: 5px;
+	border: 1px solid linen;
+}
+
+button {
+	cursor: pointer;
+	background-color: darkblue;
+	color: white;
+	border: none;
+	width: 150px;
+}
+
+button:hover {
+	background-color: darkslateblue;
+}
+
+body {
+	margin: 0;
+	overflow-x: hidden;
+}
